@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[54,)"
+license="All Rights Reserved"
+[[mods]]
+modId="therebackrooms"
+version="${mod_version}"
+displayName="TheREBackrooms"
+authors="Даниял"
+description='''Found-footage liminal horror adventure.'''
+[[dependencies.therebackrooms]]
+modId="forge"
+mandatory=true
+versionRange="[54.1.16,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.therebackrooms]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.4,1.21.5)"
+ordering="NONE"
+side="BOTH"
